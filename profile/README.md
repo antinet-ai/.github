@@ -1,21 +1,14 @@
-<div align="center">
-  <h1>Antinet</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antinet-ai/.github/main/profile/symbol-dark.svg">
+    <img alt="The Antinet symbol drawn in dots" src="https://raw.githubusercontent.com/antinet-ai/.github/main/profile/symbol-light.svg" width="280">
+  </picture>
+</p>
 
- 
+### Antinet
 
+Our goal is to help people own, run and train their own intelligence on the machines, networks and private clouds that belong to them.
 
-  <a href="https://apps.apple.com/app/offeline-private-ai-assistant/id6789920509">
-    <img
-      src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
-      alt="Download on the App Store"
-      height="60"
-    />
-  </a>
+We believe that a model you rely on should be yours in the same way that your data is, so we build our software to work without the internet and to keep your models and your data on hardware you control.
 
- <p>
-  This is a fun app for running offline models
-  </p>
-
-</div>
-
-
+You can find out more about us at [antinet.co](https://antinet.co), and we publish our research at [antinet.co/blog](https://antinet.co/blog).
