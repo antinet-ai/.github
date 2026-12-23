@@ -7,7 +7,7 @@
 
 ### Antinet
 
-We build infrastructure that extends what open-weight and on-device models can do for work.
+We build infrastructure that extends what open weight and ML models can do for work.
 
 Our philosophy is that people should have the freedom to possess, preserve, adapt and exercise artificial intelligence independently.
 
