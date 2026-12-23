@@ -7,8 +7,8 @@
 
 ### Antinet
 
-Our goal is to help people own, run and train their own intelligence on the machines, networks and private clouds that belong to them.
+We build infrastructure that extends what open-weight and on-device models can do for work.
 
-We believe that a model you rely on should be yours in the same way that your data is, so we build our software to work without the internet and to keep your models and your data on hardware you control.
+Our philosophy is that people should have the freedom to possess, preserve, adapt and exercise artificial intelligence independently.
 
-You can find out more about us at [antinet.co](https://antinet.co), and we publish our research at [antinet.co/blog](https://antinet.co/blog).
+You can find out more about us at [antinet.co](https://antinet.co) and read our research at [antinet.co/blog](https://antinet.co/blog).
